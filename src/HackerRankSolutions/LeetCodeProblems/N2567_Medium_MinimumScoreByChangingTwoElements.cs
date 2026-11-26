@@ -33,7 +33,7 @@ namespace HackerRankSolutions.LeetCodeProblems;
 /// M = 57.48 MB, beats 71.43%.
 /// ---
 /// Complexity Analysis:
-/// O(n*log(n)), O(1) space.
+/// O(n*log(n)), O(log(n)) space.
 /// </summary>
 [TestFixture(Description = "Medium" + "https://leetcode.com/problems/minimum-score-by-changing-two-elements/")]
 public class N2567_Medium_MinimumScoreByChangingTwoElements
