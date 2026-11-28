@@ -20,6 +20,35 @@ public class TreeNode
         this.left = left;
         this.right = right;
     }
+    
+    public static IList<IList<int>> GetLevels(TreeNode? root)
+    {
+        var result = new List<IList<int>>();
+        if (root == null)
+            return result;
+
+        var queue = new Queue<TreeNode>();
+        queue.Enqueue(root);
+
+        while (queue.Count > 0)
+        {
+            int levelSize = queue.Count; // Количество узлов на текущем уровне
+            var currentLevel = new List<int>(levelSize);
+
+            for (int i = 0; i < levelSize; i++)
+            {
+                TreeNode node = queue.Dequeue();
+                currentLevel.Add(node.val);
+
+                if (node.left != null) queue.Enqueue(node.left);
+                if (node.right != null) queue.Enqueue(node.right);
+            }
+
+            result.Add(currentLevel);
+        }
+
+        return result;
+    }
 
     public static TreeNode? FindNode(TreeNode? root, int target)
     {
@@ -29,6 +58,18 @@ public class TreeNode
             return root;
         
         return FindNode(root.left, target) ?? FindNode(root.right, target);
+    }
+
+    public override bool Equals(object? obj)
+    {
+        return ReferenceEquals(this, obj) ||
+               obj is TreeNode other && val == other.val &&
+               Equals(left, other.left) && Equals(right, other.right);
+    }
+
+    public override int GetHashCode()
+    {
+        return val.GetHashCode();
     }
 
     public override string ToString()
