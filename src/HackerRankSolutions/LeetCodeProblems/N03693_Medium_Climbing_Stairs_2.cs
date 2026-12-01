@@ -13,7 +13,7 @@ namespace HackerRankSolutions.LeetCodeProblems;
 /// M = 75 MB, beats 44%.
 /// </summary>
 [TestFixture(Description = "Medium" + "https://leetcode.com/problems/climbing-stairs-ii/")]
-public class N03693_Medium_Climbing_Stairs_Il
+public class N03693_Medium_Climbing_Stairs_2
 {
     public static IEnumerable<TestCaseData> TestSource()
     {
