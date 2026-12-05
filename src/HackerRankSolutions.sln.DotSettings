@@ -1,0 +1,63 @@
+<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/QuickList/=F0CA621CDF5AB24282D8CDC11C520997/Entry/=DF3F37C15A6A0C48BF10D54C65DC54EB/@KeyIndexDefined">True</s:Boolean>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/QuickList/=F0CA621CDF5AB24282D8CDC11C520997/Entry/=DF3F37C15A6A0C48BF10D54C65DC54EB/EntryName/@EntryValue">LeetcodeTestFixture</s:String>
+	<s:Int64 x:Key="/Default/PatternsAndTemplates/LiveTemplates/QuickList/=F0CA621CDF5AB24282D8CDC11C520997/Entry/=DF3F37C15A6A0C48BF10D54C65DC54EB/Position/@EntryValue">10</s:Int64>
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/@KeyIndexDefined">True</s:Boolean>
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Applicability/=File/@EntryIndexedValue">True</s:Boolean>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/CustomProperties/=Category/@EntryIndexedValue">Primary</s:String>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/CustomProperties/=Extension/@EntryIndexedValue">cs</s:String>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/CustomProperties/=FileName/@EntryIndexedValue">N00000_Difficulty_TaskName</s:String>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/CustomProperties/=ValidateFileName/@EntryIndexedValue">True</s:String>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Description/@EntryValue">LeetcodeTestFixture</s:String>
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Field/=CLASS/@KeyIndexDefined">True</s:Boolean>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Field/=CLASS/Expression/@EntryValue">getAlphaNumericFileNameWithoutExtension()</s:String>
+	<s:Int64 x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Field/=CLASS/InitialRange/@EntryValue">-1</s:Int64>
+	<s:Int64 x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Field/=CLASS/Order/@EntryValue">0</s:Int64>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Image/@EntryValue">CSharp</s:String>
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Reformat/@EntryValue">True</s:Boolean>
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Scope/=E8F0594528C33E45BBFEC6CFE851095D/@KeyIndexDefined">True</s:Boolean>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Scope/=E8F0594528C33E45BBFEC6CFE851095D/Type/@EntryValue">InCSharpProjectFile</s:String>
+	<s:Boolean x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/ShortenQualifiedReferences/@EntryValue">True</s:Boolean>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/Text/@EntryValue">using System.Collections.Generic;
+using NUnit.Framework;
+
+namespace HackerRankSolutions.LeetCodeProblems;
+
+/// &lt;summary&gt;
+/// # Main idea:
+/// Description idea.
+/// &lt;see cref="Method"/&gt;
+/// Extra explanation.
+/// ---
+/// Performance:
+/// RT = 00 ms, beats 000.00%.
+/// M = 00.00 MB, beats 00.00%.
+/// ---
+/// Complexity Analysis:
+/// Time: O(1);
+/// Space: O(1).
+/// &lt;/summary&gt;
+[TestFixture(Description = "Difficulty" + "https://leetcode.com/problems/problem-slug/")]
+public class $CLASS$
+{
+    public static IEnumerable&lt;TestCaseData&gt; TestSource()
+    {
+        // Add test cases with inputs and expected results.
+        yield break;
+    }
+
+    [Test]
+    [TestCaseSource(nameof(TestSource))]
+    public void Solve(int expected)
+    {
+        var ret = Method();
+        Assert.That(ret, Is.EqualTo(expected), "Result calculated incorrectly.");
+    }
+
+    public int Method()
+    {
+        return default;
+    }$END$
+}</s:String>
+	<s:String x:Key="/Default/PatternsAndTemplates/LiveTemplates/Template/=DF3F37C15A6A0C48BF10D54C65DC54EB/UITag/@EntryValue">Test</s:String>
+</wpf:ResourceDictionary>
