@@ -1,5 +1,5 @@
 using System.Collections.Generic;
-using System.Text;
+using HackerRankSolutions.LeetCodeProblems.Helpers;
 using NUnit.Framework;
 
 namespace HackerRankSolutions.LeetCodeProblems;
@@ -28,7 +28,7 @@ public class N00048_Medium_RotateImage
     {
         Rotate(grid);
         
-        Assert.That(grid, Is.EqualTo(expected), $"Result calculated incorrectly. {ToString(grid)}\n{ToString(expected)}");
+        Assert.That(grid, Is.EqualTo(expected), $"Result calculated incorrectly. {Helper.ToString(grid)}\n{Helper.ToString(expected)}");
     }
     
     public void Rotate(int[][] matrix)
@@ -43,20 +43,5 @@ public class N00048_Medium_RotateImage
         for (int j = 0; j < n; j++)
             for (int i = 0; i < last; i++)
                 (matrix[j][i], matrix[j][n - 1 - i]) = (matrix[j][n - 1 - i], matrix[j][i]);
-    }
-    
-    private string ToString(int[][] matrix)
-    {
-        var sb = new StringBuilder();
-        foreach (var i in matrix)
-        {
-            var s = string.Empty;
-            foreach (var j in i)
-                s += j + " ";
-
-            sb.Append('\n');
-            sb.Append(s);
-        }
-        return sb.ToString();
     }
 }
