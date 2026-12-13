@@ -29,6 +29,7 @@ public class N02097_Hard_ValidArrangementOfPairs
             new [] { new [] {5,1,9,11}, new [] {2,4,8,10}, new [] {13,3,6,7}, new [] {15,14,12,16}},
             new [] { new [] {15,13,2,5}, new [] {14,3,4,1}, new [] {12,6,8,9}, new [] {16,7,10,11}});
     }
+    
 
     [Test]
     [TestCaseSource(nameof(TestSource))]
