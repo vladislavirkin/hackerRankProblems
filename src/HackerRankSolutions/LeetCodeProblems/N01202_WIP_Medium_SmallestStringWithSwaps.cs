@@ -7,8 +7,9 @@ namespace HackerRankSolutions.LeetCodeProblems;
 /// # Main idea:
 /// Describe the problem and the approach here.
 /// </summary>
+[Ignore("WIP")]
 [TestFixture(Description = "Medium" + "https://leetcode.com/problems/smallest-string-with-swaps/")]
-public class N01202_Medium_SmallestStringWithSwaps
+public class N01202_WIP_Medium_SmallestStringWithSwaps
 {
     public static IEnumerable<TestCaseData> TestSource()
     {

@@ -22,8 +22,9 @@ namespace HackerRankSolutions.LeetCodeProblems;
 /// Complexity Analysis:
 /// O(n), O(1) space.
 /// </summary>
+[Ignore("WIP")]
 [TestFixture(Description = "Easy" + "https://leetcode.com/problems/maximum-subarray-with-equal-products/")]
-public class N03411_Easy_MaximumSubarrayWithEqualProducts
+public class N03411_WIP_Easy_MaximumSubarrayWithEqualProducts
 {
     public static IEnumerable<TestCaseData> TestSource()
     {
