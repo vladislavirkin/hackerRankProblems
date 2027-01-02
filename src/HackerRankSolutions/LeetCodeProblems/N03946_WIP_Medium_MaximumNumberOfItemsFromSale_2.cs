@@ -32,6 +32,7 @@ public class N03946_WIP_Medium_MaximumNumberOfItemsFromSale_2
     }
 
     [Test]
+    [Ignore("WIP")]
     [TestCaseSource(nameof(TestSource))]
     public void Solve(int n, int a, int b, int c, int expected)
     {

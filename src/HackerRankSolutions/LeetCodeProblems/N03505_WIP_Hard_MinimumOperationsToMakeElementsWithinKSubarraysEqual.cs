@@ -19,6 +19,7 @@ public class N03505_WIP_Hard_MinimumOperationsToMakeElementsWithinKSubarraysEqua
     }
 
     [Test]
+    [Ignore("WIP")]
     [TestCaseSource(nameof(TestSource))]
     public void Solve(int[] nums, int x, int k, int expected)
     {

@@ -10,6 +10,7 @@ jobs:
   build:
 
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
     - uses: actions/checkout@v2
@@ -25,4 +26,23 @@ jobs:
       run: dotnet build --no-restore
     - name: Test
       working-directory: ./src/
-      run: dotnet test --no-build --verbosity normal
+      shell: bash
+      run: dotnet test --no-build --verbosity normal --blame-hang-timeout 1m -- NUnit.DisplayName=FullName 2>&1 | tee "$RUNNER_TEMP/test.log"
+    - name: Test results
+      if: always()
+      shell: bash
+      run: |
+        log="$RUNNER_TEMP/test.log"
+        {
+          echo '### Test results'
+          echo '```'
+          if [ -f "$log" ]; then
+            grep -E '^Test Run |^ *(Total tests|Passed|Failed|Skipped): ' "$log" || echo 'Test run did not finish'
+            echo
+            echo 'Failed tests:'
+            grep -E '^ +Failed [^:]' "$log" | sed -E 's/^ +Failed /- /' || echo 'none'
+          else
+            echo 'Tests did not run'
+          fi
+          echo '```'
+        } | tee -a "$GITHUB_STEP_SUMMARY"

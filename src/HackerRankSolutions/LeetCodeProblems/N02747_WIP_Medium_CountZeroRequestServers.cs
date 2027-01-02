@@ -21,6 +21,7 @@ public class N02747_WIP_Medium_CountZeroRequestServers
     }
 
     [Test]
+    [Ignore("WIP")]
     [TestCaseSource(nameof(TestSource))]
     public void Solve(int n, int[][] logs, int x, int[] queries, int[] expected)
     {

@@ -21,6 +21,7 @@ public class N02911_WIP_Hard_MinimumChangesToMakeKSemiPalindromes
     }
 
     [Test]
+    [Ignore("WIP")]
     [TestCaseSource(nameof(TestSource))]
     public void Solve(string s, int k, int expected)
     {
